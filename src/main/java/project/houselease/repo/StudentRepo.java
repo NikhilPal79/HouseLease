@@ -3,7 +3,8 @@ package project.houselease.repo;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 import project.houselease.dto.StudentDto;
+import project.houselease.entity.Student;
 
 @Repository
-public interface StudentRepo extends JpaRepository<StudentDto, Integer> {
+public interface StudentRepo extends JpaRepository<Student, Long> {
 }
