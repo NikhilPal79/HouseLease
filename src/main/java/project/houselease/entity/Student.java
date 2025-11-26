@@ -6,8 +6,7 @@ import lombok.extern.slf4j.Slf4j;
 
 @Data
 @Entity
-@AllArgsConstructor
-@NoArgsConstructor
+
 
 public class Student {
     @Id
@@ -17,6 +16,17 @@ public class Student {
     private String name;
     private String surname;
     private String job;
+
+    public Student() {
+        super();
+    }
+
+    public Student(Long id, String name, String surname, String job) {
+        this.id = id;
+        this.name = name;
+        this.surname = surname;
+        this.job = job;
+    }
 
     public Long getId() {
         return id;
